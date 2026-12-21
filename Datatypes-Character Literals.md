@@ -11,4 +11,8 @@ To write a Python program that prints the characters `'T'` and `'a'` using chara
 
 ## Output
 
+![Output](screenshots/q2_output.png)
+
 ## Result
+
+Thus the program was executed successfully.

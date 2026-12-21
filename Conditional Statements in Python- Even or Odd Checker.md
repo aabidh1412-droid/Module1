@@ -15,4 +15,8 @@ To write a Python program to check whether the given number is **even** or **odd
 
 ## Output
 
+![Output](screenshots/q5_output.png)
+
 ## Result
+
+Thus the program was executed successfully.

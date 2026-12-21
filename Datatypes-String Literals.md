@@ -12,4 +12,8 @@ To write a Python program to read a string from the user and then print it.
 
 ## Output
 
+![Output](screenshots/q4_output.png)
+
 ## Result
+
+Thus the program was executed successfully.

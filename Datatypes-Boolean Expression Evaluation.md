@@ -18,4 +18,9 @@ To write a Python program that evaluates and prints the results of boolean and a
 Add Code here
 
 ## Output
+
+![Output](screenshots/q1_output.png)
+
 ## Result
+
+Thus the program was executed successfully.
